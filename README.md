@@ -18,15 +18,15 @@ Golden Treasure Hotel is a complete web application developed as an academic pro
 ![Golden Treasue - Search Component - Room](https://github.com/DanyGHub/Portfolio/blob/main/GT-3.png)
 
 ### EduParty | Android Multiplayer Game
-A dynamic multiplayer party game for Android, inspired by board-game classics, where 1-4 players compete in real-time mini-games over the same local network. Demonstrates advanced Kotlin coroutines, custom game networking, and interactive design for mobile gaming.
+A dynamic multiplayer party game for Android, inspired by board-game classics, where 1-4 players compete in real-time mini-games over the same local network. Using advanced Kotlin coroutines, custom game networking, and interactive design for mobile gaming.
 ![EduParty - Splash](https://github.com/DanyGHub/Portfolio/blob/main/EP-1.jpg)
 ![EduParty - Multiplayer-Room](https://github.com/DanyGHub/Portfolio/blob/main/EP-2.jpg)
 ![EduParty - In-Game](https://github.com/DanyGHub/Portfolio/blob/main/EP-3.jpg)
 
 ### NetSpy | PacketSniffer
-NetSpy is a native desktop application for Windows that captures, analyzes, and visualizes network traffic in real-time. Developed as a systems engineering capstone project, this tool demonstrates low-level network programming, packet dissection, and the development of professional desktop applications using C and Qt Creator Framework.
+NetSpy is a native desktop application for Windows that captures, analyzes, and visualizes network traffic in real-time. Developed as a systems engineering capstone project using C and Qt Creator Framework.
 ![NetSpy - Running](https://github.com/DanyGHub/Portfolio/blob/main/NS.png)
 
 ## Contact & Links 📫
-- [GitHub Main Profile:](https://github.com/DanyGHub)
+- [GitHub Main Profile](https://github.com/DanyGHub)
 - Email: angeldaniellopezrodriguez123@gmail.com
